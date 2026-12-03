@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T00:35:41.835390Z",
+  "lastUpdated": "2026-12-03T05:46:45.005895Z",
   "season": 2026,
   "teams": {
     "TB": {
@@ -216,6 +216,20 @@
           "pbStuff": 55.2,
           "pbCommand": 52.2,
           "WAR": 2.4
+        },
+        {
+          "name": "Matthew Boyd",
+          "fgPlayerId": 15440,
+          "G": 22,
+          "GS": 22,
+          "IP": 126.2,
+          "kPct": 0.185,
+          "bbPct": 0.075,
+          "BABIP": 0.273,
+          "FIP": 4.2,
+          "pbStuff": 46.8,
+          "pbCommand": 56.1,
+          "WAR": 1.6
         },
         {
           "name": "Griffin Jax",
@@ -442,6 +456,20 @@
           "WAR": -0.1
         },
         {
+          "name": "Jeffrey Springs",
+          "fgPlayerId": 17677,
+          "G": 29,
+          "GS": 29,
+          "IP": 142.2,
+          "kPct": 0.178,
+          "bbPct": 0.09,
+          "BABIP": 0.278,
+          "FIP": 6.0,
+          "pbStuff": 46.6,
+          "pbCommand": 53.8,
+          "WAR": -0.4
+        },
+        {
           "name": "Mason Englert",
           "fgPlayerId": 22288,
           "G": 15,
@@ -630,6 +658,20 @@
         }
       ],
       "pitchers": [
+        {
+          "name": "Kevin Gausman",
+          "fgPlayerId": 14107,
+          "G": 32,
+          "GS": 32,
+          "IP": 177.2,
+          "kPct": 0.245,
+          "bbPct": 0.063,
+          "BABIP": 0.311,
+          "FIP": 3.7,
+          "pbStuff": 51.5,
+          "pbCommand": 59.6,
+          "WAR": 3.1
+        },
         {
           "name": "Keider Montero",
           "fgPlayerId": 22630,
@@ -853,20 +895,6 @@
           "pbStuff": 28.1,
           "pbCommand": 20.0,
           "WAR": -0.1
-        },
-        {
-          "name": "Brenan Hanifee",
-          "fgPlayerId": 22304,
-          "G": 23,
-          "GS": 2,
-          "IP": 21.1,
-          "kPct": 0.108,
-          "bbPct": 0.075,
-          "BABIP": 0.271,
-          "FIP": 6.3,
-          "pbStuff": 44.3,
-          "pbCommand": 55.8,
-          "WAR": -0.4
         },
         {
           "name": "Luis Gil",
