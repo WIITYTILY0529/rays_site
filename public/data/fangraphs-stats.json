@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T19:32:37.680167Z",
+  "lastUpdated": "2026-12-10T21:31:41.193254Z",
   "season": 2026,
   "teams": {
     "TB": {
@@ -199,8 +199,8 @@
           "bbPct": 0.048,
           "BABIP": 0.251,
           "FIP": 2.8,
-          "pbStuff": 54.7,
-          "pbCommand": 56.4,
+          "pbStuff": 55.8,
+          "pbCommand": 58.5,
           "WAR": 5.0
         },
         {
@@ -213,8 +213,8 @@
           "bbPct": 0.08,
           "BABIP": 0.253,
           "FIP": 3.5,
-          "pbStuff": 55.2,
-          "pbCommand": 52.2,
+          "pbStuff": 56.6,
+          "pbCommand": 50.6,
           "WAR": 2.4
         },
         {
@@ -227,8 +227,8 @@
           "bbPct": 0.075,
           "BABIP": 0.273,
           "FIP": 4.2,
-          "pbStuff": 46.8,
-          "pbCommand": 56.1,
+          "pbStuff": 39.7,
+          "pbCommand": 57.5,
           "WAR": 1.6
         },
         {
@@ -241,8 +241,8 @@
           "bbPct": 0.076,
           "BABIP": 0.282,
           "FIP": 3.8,
-          "pbStuff": 59.5,
-          "pbCommand": 56.7,
+          "pbStuff": 65.4,
+          "pbCommand": 58.6,
           "WAR": 1.6
         },
         {
@@ -255,8 +255,8 @@
           "bbPct": 0.065,
           "BABIP": 0.272,
           "FIP": 4.1,
-          "pbStuff": 49.3,
-          "pbCommand": 55.3,
+          "pbStuff": 44.6,
+          "pbCommand": 56.1,
           "WAR": 1.5
         },
         {
@@ -269,8 +269,8 @@
           "bbPct": 0.039,
           "BABIP": 0.25,
           "FIP": 3.0,
-          "pbStuff": 55.9,
-          "pbCommand": 58.1,
+          "pbStuff": 58.0,
+          "pbCommand": 61.0,
           "WAR": 1.4
         },
         {
@@ -283,8 +283,8 @@
           "bbPct": 0.09,
           "BABIP": 0.203,
           "FIP": 3.1,
-          "pbStuff": 61.3,
-          "pbCommand": 57.7,
+          "pbStuff": 69.1,
+          "pbCommand": 60.7,
           "WAR": 1.3
         },
         {
@@ -297,8 +297,8 @@
           "bbPct": 0.065,
           "BABIP": 0.22,
           "FIP": 3.4,
-          "pbStuff": 47.1,
-          "pbCommand": 57.7,
+          "pbStuff": 40.7,
+          "pbCommand": 59.9,
           "WAR": 1.3
         },
         {
@@ -311,8 +311,8 @@
           "bbPct": 0.039,
           "BABIP": 0.208,
           "FIP": 2.9,
-          "pbStuff": 53.6,
-          "pbCommand": 54.6,
+          "pbStuff": 54.4,
+          "pbCommand": 56.1,
           "WAR": 0.8
         },
         {
@@ -325,8 +325,8 @@
           "bbPct": 0.111,
           "BABIP": 0.24,
           "FIP": 3.0,
-          "pbStuff": 62.1,
-          "pbCommand": 47.0,
+          "pbStuff": 70.4,
+          "pbCommand": 41.5,
           "WAR": 0.6
         },
         {
@@ -339,8 +339,8 @@
           "bbPct": 0.062,
           "BABIP": 0.306,
           "FIP": 4.0,
-          "pbStuff": 53.7,
-          "pbCommand": 57.0,
+          "pbStuff": 53.8,
+          "pbCommand": 59.9,
           "WAR": 0.4
         },
         {
@@ -353,8 +353,8 @@
           "bbPct": 0.122,
           "BABIP": 0.32,
           "FIP": 4.1,
-          "pbStuff": 57.6,
-          "pbCommand": 51.5,
+          "pbStuff": 61.5,
+          "pbCommand": 49.4,
           "WAR": 0.2
         },
         {
@@ -367,8 +367,8 @@
           "bbPct": 0.118,
           "BABIP": 0.333,
           "FIP": 3.5,
-          "pbStuff": 50.9,
-          "pbCommand": 47.1,
+          "pbStuff": 47.9,
+          "pbCommand": 41.4,
           "WAR": 0.1
         },
         {
@@ -395,8 +395,8 @@
           "bbPct": 0.083,
           "BABIP": 0.188,
           "FIP": 4.7,
-          "pbStuff": 52.3,
-          "pbCommand": 52.9,
+          "pbStuff": 50.9,
+          "pbCommand": 51.9,
           "WAR": -0.0
         },
         {
@@ -409,8 +409,8 @@
           "bbPct": 0.073,
           "BABIP": 0.247,
           "FIP": 5.0,
-          "pbStuff": 51.5,
-          "pbCommand": 58.1,
+          "pbStuff": 49.1,
+          "pbCommand": 61.1,
           "WAR": -0.0
         },
         {
@@ -423,8 +423,8 @@
           "bbPct": 0.048,
           "BABIP": 0.211,
           "FIP": 6.3,
-          "pbStuff": 20.0,
-          "pbCommand": 32.4,
+          "pbStuff": 0.0,
+          "pbCommand": 0.0,
           "WAR": -0.1
         },
         {
@@ -437,8 +437,8 @@
           "bbPct": 0.229,
           "BABIP": 0.333,
           "FIP": 6.1,
-          "pbStuff": 54.6,
-          "pbCommand": 36.2,
+          "pbStuff": 55.4,
+          "pbCommand": 21.8,
           "WAR": -0.1
         },
         {
@@ -451,8 +451,8 @@
           "bbPct": 0.25,
           "BABIP": 0.1,
           "FIP": 6.3,
-          "pbStuff": 75.6,
-          "pbCommand": 48.1,
+          "pbStuff": 80.0,
+          "pbCommand": 43.2,
           "WAR": -0.1
         },
         {
@@ -465,8 +465,8 @@
           "bbPct": 0.09,
           "BABIP": 0.278,
           "FIP": 6.0,
-          "pbStuff": 46.6,
-          "pbCommand": 53.8,
+          "pbStuff": 39.3,
+          "pbCommand": 53.5,
           "WAR": -0.4
         },
         {
@@ -479,8 +479,8 @@
           "bbPct": 0.05,
           "BABIP": 0.331,
           "FIP": 6.2,
-          "pbStuff": 47.7,
-          "pbCommand": 60.3,
+          "pbStuff": 41.7,
+          "pbCommand": 65.1,
           "WAR": -0.5
         }
       ]
@@ -668,8 +668,8 @@
           "bbPct": 0.063,
           "BABIP": 0.311,
           "FIP": 3.7,
-          "pbStuff": 51.5,
-          "pbCommand": 59.6,
+          "pbStuff": 49.3,
+          "pbCommand": 63.9,
           "WAR": 3.1
         },
         {
@@ -682,8 +682,8 @@
           "bbPct": 0.059,
           "BABIP": 0.234,
           "FIP": 4.0,
-          "pbStuff": 49.6,
-          "pbCommand": 55.5,
+          "pbStuff": 45.4,
+          "pbCommand": 56.6,
           "WAR": 2.5
         },
         {
@@ -696,8 +696,8 @@
           "bbPct": 0.088,
           "BABIP": 0.293,
           "FIP": 4.1,
-          "pbStuff": 49.1,
-          "pbCommand": 52.2,
+          "pbStuff": 44.2,
+          "pbCommand": 50.6,
           "WAR": 2.0
         },
         {
@@ -710,8 +710,8 @@
           "bbPct": 0.079,
           "BABIP": 0.248,
           "FIP": 4.1,
-          "pbStuff": 53.4,
-          "pbCommand": 54.8,
+          "pbStuff": 53.7,
+          "pbCommand": 55.8,
           "WAR": 1.6
         },
         {
@@ -724,8 +724,8 @@
           "bbPct": 0.083,
           "BABIP": 0.36,
           "FIP": 2.6,
-          "pbStuff": 55.6,
-          "pbCommand": 55.7,
+          "pbStuff": 57.0,
+          "pbCommand": 56.9,
           "WAR": 0.8
         },
         {
@@ -738,8 +738,8 @@
           "bbPct": 0.094,
           "BABIP": 0.282,
           "FIP": 4.3,
-          "pbStuff": 53.9,
-          "pbCommand": 52.1,
+          "pbStuff": 54.0,
+          "pbCommand": 50.5,
           "WAR": 0.7
         },
         {
@@ -752,8 +752,8 @@
           "bbPct": 0.083,
           "BABIP": 0.27,
           "FIP": 4.2,
-          "pbStuff": 54.6,
-          "pbCommand": 51.5,
+          "pbStuff": 55.6,
+          "pbCommand": 49.5,
           "WAR": 0.5
         },
         {
@@ -766,8 +766,8 @@
           "bbPct": 0.063,
           "BABIP": 0.243,
           "FIP": 4.2,
-          "pbStuff": 53.1,
-          "pbCommand": 54.0,
+          "pbStuff": 53.0,
+          "pbCommand": 53.8,
           "WAR": 0.5
         },
         {
@@ -780,8 +780,8 @@
           "bbPct": 0.074,
           "BABIP": 0.23,
           "FIP": 3.5,
-          "pbStuff": 47.5,
-          "pbCommand": 46.7,
+          "pbStuff": 41.2,
+          "pbCommand": 40.6,
           "WAR": 0.4
         },
         {
@@ -794,8 +794,8 @@
           "bbPct": 0.084,
           "BABIP": 0.294,
           "FIP": 3.4,
-          "pbStuff": 53.3,
-          "pbCommand": 60.4,
+          "pbStuff": 53.8,
+          "pbCommand": 65.3,
           "WAR": 0.3
         },
         {
@@ -808,8 +808,8 @@
           "bbPct": 0.063,
           "BABIP": 0.296,
           "FIP": 4.1,
-          "pbStuff": 52.5,
-          "pbCommand": 52.0,
+          "pbStuff": 51.5,
+          "pbCommand": 50.5,
           "WAR": 0.3
         },
         {
@@ -822,8 +822,8 @@
           "bbPct": 0.086,
           "BABIP": 0.347,
           "FIP": 3.4,
-          "pbStuff": 53.7,
-          "pbCommand": 57.9,
+          "pbStuff": 53.9,
+          "pbCommand": 60.7,
           "WAR": 0.3
         },
         {
@@ -836,8 +836,8 @@
           "bbPct": 0.105,
           "BABIP": 0.225,
           "FIP": 3.5,
-          "pbStuff": 55.6,
-          "pbCommand": 53.6,
+          "pbStuff": 57.1,
+          "pbCommand": 52.9,
           "WAR": 0.3
         },
         {
@@ -850,8 +850,8 @@
           "bbPct": 0.143,
           "BABIP": 0.364,
           "FIP": 5.4,
-          "pbStuff": 58.3,
-          "pbCommand": 45.1,
+          "pbStuff": 63.0,
+          "pbCommand": 37.8,
           "WAR": -0.0
         },
         {
@@ -864,8 +864,8 @@
           "bbPct": 0.087,
           "BABIP": 0.339,
           "FIP": 5.5,
-          "pbStuff": 49.1,
-          "pbCommand": 50.5,
+          "pbStuff": 44.3,
+          "pbCommand": 47.4,
           "WAR": -0.1
         },
         {
@@ -878,8 +878,8 @@
           "bbPct": 0.098,
           "BABIP": 0.156,
           "FIP": 4.5,
-          "pbStuff": 48.7,
-          "pbCommand": 49.6,
+          "pbStuff": 44.1,
+          "pbCommand": 46.8,
           "WAR": -0.1
         },
         {
@@ -892,7 +892,7 @@
           "bbPct": 0.333,
           "BABIP": 0.25,
           "FIP": 18.6,
-          "pbStuff": 28.1,
+          "pbStuff": 20.0,
           "pbCommand": 20.0,
           "WAR": -0.1
         },
@@ -906,8 +906,8 @@
           "bbPct": 0.145,
           "BABIP": 0.19,
           "FIP": 7.1,
-          "pbStuff": 57.0,
-          "pbCommand": 45.8,
+          "pbStuff": 60.2,
+          "pbCommand": 39.1,
           "WAR": -0.5
         },
         {
@@ -920,8 +920,8 @@
           "bbPct": 0.126,
           "BABIP": 0.32,
           "FIP": 5.4,
-          "pbStuff": 52.1,
-          "pbCommand": 50.9,
+          "pbStuff": 50.3,
+          "pbCommand": 48.3,
           "WAR": -0.8
         }
       ]
