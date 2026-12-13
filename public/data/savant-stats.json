@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T21:18:47.890763Z",
+  "lastUpdated": "2026-12-13T20:39:58.176482Z",
   "players": {
     "702047": {
       "name": "Alex Cook",
@@ -1389,18 +1389,6 @@
         }
       ]
     },
-    "671212": {
-      "name": "Joe Boyle",
-      "position": "P",
-      "type": "pitching",
-      "metrics": [
-        {
-          "name": "Usage vs. LHH",
-          "value": "Pitch Run Value",
-          "percentile": 1
-        }
-      ]
-    },
     "666018": {
       "name": "Jonathan Aranda",
       "position": "1B",
@@ -1408,7 +1396,7 @@
       "metrics": [
         {
           "name": "5",
-          "value": "50",
+          "value": "52",
           "percentile": 84
         },
         {
