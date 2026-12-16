@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T01:49:33.076603Z",
+  "lastUpdated": "2026-12-16T16:33:29.359365Z",
   "players": {
     "702047": {
       "name": "Alex Cook",
@@ -1408,7 +1408,7 @@
       "metrics": [
         {
           "name": "5",
-          "value": "52",
+          "value": "50",
           "percentile": 84
         },
         {
