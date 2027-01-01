@@ -1,531 +1,20 @@
 {
-  "lastUpdated": "2026-12-31T13:44:49.978065Z",
+  "lastUpdated": "2027-01-01T14:15:50.648487Z",
   "players": {
-    "702047": {
-      "name": "Alex Cook",
-      "position": "P",
-      "type": "pitching",
-      "metrics": [
-        {
-          "name": "Usage vs. LHH",
-          "value": "Pitch Run Value",
-          "percentile": 1
-        }
-      ]
-    },
-    "693739": {
-      "name": "Alexander Alberto",
-      "position": "P",
-      "type": "pitching",
-      "metrics": [
-        {
-          "name": "Career Minors",
-          "value": "",
-          "percentile": 9
-        },
-        {
-          "name": "Career Minors",
-          "value": "",
-          "percentile": 9
-        },
-        {
-          "name": "Career Minors",
-          "value": "153",
-          "percentile": 20
-        },
-        {
-          "name": "2 Teams",
-          "value": "",
-          "percentile": 45
-        },
-        {
-          "name": "2 Teams",
-          "value": "",
-          "percentile": 49
-        },
-        {
-          "name": "Montgomery Biscuits",
-          "value": "April",
-          "percentile": 1
-        },
-        {
-          "name": "Montgomery Biscuits",
-          "value": "May",
-          "percentile": 0
-        },
-        {
-          "name": "2 Teams",
-          "value": "June",
-          "percentile": 1
-        },
-        {
-          "name": "Durham Bulls",
-          "value": "July",
-          "percentile": 1
-        },
-        {
-          "name": "Durham Bulls",
-          "value": "August",
-          "percentile": 0
-        },
-        {
-          "name": "Durham Bulls",
-          "value": "September",
-          "percentile": 0
-        },
-        {
-          "name": "2 Teams",
-          "value": "First Half",
-          "percentile": 2
-        },
-        {
-          "name": "Durham Bulls",
-          "value": "Second Half",
-          "percentile": 1
-        },
-        {
-          "name": "2 Teams",
-          "value": "",
-          "percentile": 46
-        },
-        {
-          "name": "2 Teams",
-          "value": "",
-          "percentile": 9
-        },
-        {
-          "name": "2 Teams",
-          "value": "",
-          "percentile": 34
-        },
-        {
-          "name": "2 Teams",
-          "value": "",
-          "percentile": 13
-        },
-        {
-          "name": "2 Teams",
-          "value": "",
-          "percentile": 10
-        },
-        {
-          "name": "2 Teams",
-          "value": "",
-          "percentile": 19
-        },
-        {
-          "name": "2 Teams",
-          "value": "",
-          "percentile": 9
-        },
-        {
-          "name": "2 Teams",
-          "value": "",
-          "percentile": 10
-        },
-        {
-          "name": "2 Teams",
-          "value": "",
-          "percentile": 35
-        },
-        {
-          "name": "2 Teams",
-          "value": "Home Games",
-          "percentile": 0
-        },
-        {
-          "name": "2 Teams",
-          "value": "Away Games",
-          "percentile": 3
-        },
-        {
-          "name": "2 Teams",
-          "value": "Day Games",
-          "percentile": 0
-        },
-        {
-          "name": "2 Teams",
-          "value": "Night Games",
-          "percentile": 3
-        },
-        {
-          "name": "2 Teams",
-          "value": "",
-          "percentile": 46
-        },
-        {
-          "name": "2 Teams",
-          "value": "",
-          "percentile": 17
-        },
-        {
-          "name": "2 Teams",
-          "value": "",
-          "percentile": 47
-        },
-        {
-          "name": "2 Teams",
-          "value": "",
-          "percentile": 45
-        },
-        {
-          "name": "2 Teams",
-          "value": "",
-          "percentile": 46
-        },
-        {
-          "name": "Durham Bulls",
-          "value": "1.80",
-          "percentile": 5
-        },
-        {
-          "name": "Durham Bulls",
-          "value": "4.50",
-          "percentile": 5
-        },
-        {
-          "name": "2 Teams",
-          "value": "0.00",
-          "percentile": 2
-        },
-        {
-          "name": "Montgomery Biscuits",
-          "value": "0.00",
-          "percentile": 1
-        },
-        {
-          "name": "Durham Bulls",
-          "value": "0.00",
-          "percentile": 4
-        },
-        {
-          "name": "2 Teams",
-          "value": "1.50",
-          "percentile": 6
-        },
-        {
-          "name": "2 Teams",
-          "value": "5.00",
-          "percentile": 11
-        },
-        {
-          "name": "2 Teams",
-          "value": "7.20",
-          "percentile": 17
-        },
-        {
-          "name": "2 Teams",
-          "value": "0.64",
-          "percentile": 15
-        },
-        {
-          "name": "Montgomery Biscuits",
-          "value": "3.00",
-          "percentile": 3
-        },
-        {
-          "name": "2026-04-04",
-          "value": "Montgomery Biscuits",
-          "percentile": 0
-        },
-        {
-          "name": "2026-04-10",
-          "value": "Columbus Clingstones",
-          "percentile": 0
-        },
-        {
-          "name": "2026-04-12",
-          "value": "Columbus Clingstones",
-          "percentile": 0
-        },
-        {
-          "name": "2026-04-15",
-          "value": "Montgomery Biscuits",
-          "percentile": 0
-        },
-        {
-          "name": "2026-04-18",
-          "value": "Montgomery Biscuits",
-          "percentile": 0
-        },
-        {
-          "name": "2026-04-22",
-          "value": "Pensacola Blue Wahoos",
-          "percentile": 0
-        },
-        {
-          "name": "2026-04-25",
-          "value": "Pensacola Blue Wahoos",
-          "percentile": 0
-        },
-        {
-          "name": "2026-04-30",
-          "value": "Montgomery Biscuits",
-          "percentile": 1
-        },
-        {
-          "name": "April",
-          "value": "",
-          "percentile": 1
-        },
-        {
-          "name": "2026-05-03",
-          "value": "Montgomery Biscuits",
-          "percentile": 0
-        },
-        {
-          "name": "2026-05-07",
-          "value": "Chattanooga Lookouts",
-          "percentile": 0
-        },
-        {
-          "name": "2026-05-10",
-          "value": "Chattanooga Lookouts",
-          "percentile": 0
-        },
-        {
-          "name": "2026-05-12",
-          "value": "Biloxi Shuckers",
-          "percentile": 0
-        },
-        {
-          "name": "2026-05-15",
-          "value": "Biloxi Shuckers",
-          "percentile": 0
-        },
-        {
-          "name": "2026-05-17",
-          "value": "Biloxi Shuckers",
-          "percentile": 0
-        },
-        {
-          "name": "2026-05-20",
-          "value": "Montgomery Biscuits",
-          "percentile": 0
-        },
-        {
-          "name": "2026-05-24",
-          "value": "Montgomery Biscuits",
-          "percentile": 0
-        },
-        {
-          "name": "2026-05-29",
-          "value": "Rocket City Trash Pandas",
-          "percentile": 0
-        },
-        {
-          "name": "May",
-          "value": "",
-          "percentile": 0
-        },
-        {
-          "name": "2026-06-03",
-          "value": "Montgomery Biscuits",
-          "percentile": 0
-        },
-        {
-          "name": "2026-06-06",
-          "value": "Montgomery Biscuits",
-          "percentile": 1
-        },
-        {
-          "name": "2026-06-10",
-          "value": "Montgomery Biscuits",
-          "percentile": 0
-        },
-        {
-          "name": "2026-06-13",
-          "value": "Knoxville Smokies",
-          "percentile": 0
-        },
-        {
-          "name": "2026-06-16",
-          "value": "Jacksonville Jumbo Shrimp",
-          "percentile": 0
-        },
-        {
-          "name": "2026-06-19",
-          "value": "Jacksonville Jumbo Shrimp",
-          "percentile": 0
-        },
-        {
-          "name": "2026-06-24",
-          "value": "Durham Bulls",
-          "percentile": 0
-        },
-        {
-          "name": "2026-06-26",
-          "value": "Durham Bulls",
-          "percentile": 0
-        },
-        {
-          "name": "2026-06-30",
-          "value": "Gwinnett Stripers",
-          "percentile": 0
-        },
-        {
-          "name": "June",
-          "value": "",
-          "percentile": 0
-        },
-        {
-          "name": "June",
-          "value": "",
-          "percentile": 1
-        },
-        {
-          "name": "2026-07-02",
-          "value": "Gwinnett Stripers",
-          "percentile": 0
-        },
-        {
-          "name": "2026-07-07",
-          "value": "Durham Bulls",
-          "percentile": 0
-        },
-        {
-          "name": "2026-07-10",
-          "value": "Durham Bulls",
-          "percentile": 0
-        },
-        {
-          "name": "2026-07-18",
-          "value": "Charlotte Knights",
-          "percentile": 0
-        },
-        {
-          "name": "2026-07-22",
-          "value": "Durham Bulls",
-          "percentile": 0
-        },
-        {
-          "name": "2026-07-25",
-          "value": "Durham Bulls",
-          "percentile": 1
-        },
-        {
-          "name": "2026-07-29",
-          "value": "Gwinnett Stripers",
-          "percentile": 0
-        },
-        {
-          "name": "2026-07-31",
-          "value": "Gwinnett Stripers",
-          "percentile": 0
-        },
-        {
-          "name": "July",
-          "value": "",
-          "percentile": 1
-        },
-        {
-          "name": "2026-08-02",
-          "value": "Gwinnett Stripers",
-          "percentile": 0
-        },
-        {
-          "name": "2026-08-05",
-          "value": "Durham Bulls",
-          "percentile": 0
-        },
-        {
-          "name": "2026-08-08",
-          "value": "Durham Bulls",
-          "percentile": 0
-        },
-        {
-          "name": "2026-08-12",
-          "value": "Memphis Redbirds",
-          "percentile": 0
-        },
-        {
-          "name": "2026-08-14",
-          "value": "Memphis Redbirds",
-          "percentile": 0
-        },
-        {
-          "name": "2026-08-16",
-          "value": "Memphis Redbirds",
-          "percentile": 0
-        },
-        {
-          "name": "2026-08-20",
-          "value": "Durham Bulls",
-          "percentile": 0
-        },
-        {
-          "name": "2026-08-26",
-          "value": "Norfolk Tides",
-          "percentile": 0
-        },
-        {
-          "name": "2026-08-27",
-          "value": "Norfolk Tides",
-          "percentile": 0
-        },
-        {
-          "name": "2026-08-30",
-          "value": "Norfolk Tides",
-          "percentile": 0
-        },
-        {
-          "name": "August",
-          "value": "",
-          "percentile": 0
-        },
-        {
-          "name": "2026-09-04",
-          "value": "Durham Bulls",
-          "percentile": 0
-        },
-        {
-          "name": "2026-09-07",
-          "value": "Nashville Sounds",
-          "percentile": 0
-        },
-        {
-          "name": "2026-09-11",
-          "value": "Nashville Sounds",
-          "percentile": 0
-        },
-        {
-          "name": "2026-09-15",
-          "value": "Durham Bulls",
-          "percentile": 0
-        },
-        {
-          "name": "2026-09-19",
-          "value": "Durham Bulls",
-          "percentile": 0
-        },
-        {
-          "name": "September",
-          "value": "",
-          "percentile": 0
-        }
-      ]
-    },
-    "810938": {
-      "name": "Ben Williamson",
-      "position": "2B",
+    "666018": {
+      "name": "Jonathan Aranda",
+      "position": "1B",
       "type": "hitting",
       "metrics": [
         {
-          "name": "Batting Run Value",
-          "value": "-10",
-          "percentile": 1
-        }
-      ]
-    },
-    "811315": {
-      "name": "Brody Hopkins",
-      "position": "P",
-      "type": "pitching",
-      "metrics": [
+          "name": "5",
+          "value": "50",
+          "percentile": 84
+        },
         {
-          "name": "Usage vs. LHH",
-          "value": "Pitch Run Value",
-          "percentile": 0
+          "name": "Batting Run Value",
+          "value": "Baserunning Run Value",
+          "percentile": 18
         }
       ]
     },
@@ -541,6 +30,18 @@
         }
       ]
     },
+    "685801": {
+      "name": "Hunter Bigge",
+      "position": "P",
+      "type": "pitching",
+      "metrics": [
+        {
+          "name": "Usage vs. LHH",
+          "value": "Pitch Run Value",
+          "percentile": 3
+        }
+      ]
+    },
     "592155": {
       "name": "Cam Booser",
       "position": "P",
@@ -550,842 +51,6 @@
           "name": "Usage vs. LHH",
           "value": "Pitch Run Value",
           "percentile": 4
-        }
-      ]
-    },
-    "700246": {
-      "name": "Carson Williams",
-      "position": "SS",
-      "type": "hitting",
-      "metrics": [
-        {
-          "name": "Batting Run Value",
-          "value": "-5",
-          "percentile": 0
-        }
-      ]
-    },
-    "668984": {
-      "name": "Casey Legumina",
-      "position": "P",
-      "type": "pitching",
-      "metrics": [
-        {
-          "name": "Usage vs. LHH",
-          "value": "Pitch Run Value",
-          "percentile": 5
-        }
-      ]
-    },
-    "802415": {
-      "name": "Chandler Simpson",
-      "position": "LF",
-      "type": "hitting",
-      "metrics": [
-        {
-          "name": "99",
-          "value": "67",
-          "percentile": 13
-        },
-        {
-          "name": "Batting Run Value",
-          "value": "-11",
-          "percentile": 8
-        }
-      ]
-    },
-    "683766": {
-      "name": "Christian Koss",
-      "position": "SS",
-      "type": "hitting",
-      "metrics": [
-        {
-          "name": "Batting Run Value",
-          "value": "-9",
-          "percentile": 1
-        }
-      ]
-    },
-    "656876": {
-      "name": "Drew Rasmussen",
-      "position": "P",
-      "type": "pitching",
-      "metrics": [
-        {
-          "name": "Usage vs. LHH",
-          "value": "Pitch Run Value",
-          "percentile": 8
-        }
-      ]
-    },
-    "670955": {
-      "name": "Edwin Uceta",
-      "position": "P",
-      "type": "pitching",
-      "metrics": [
-        {
-          "name": "Usage vs. LHH",
-          "value": "Pitch Run Value",
-          "percentile": 0
-        }
-      ]
-    },
-    "664076": {
-      "name": "Garrett Cleavinger",
-      "position": "P",
-      "type": "pitching",
-      "metrics": [
-        {
-          "name": "Usage vs. LHH",
-          "value": "Pitch Run Value",
-          "percentile": 2
-        }
-      ]
-    },
-    "643377": {
-      "name": "Griffin Jax",
-      "position": "P",
-      "type": "pitching",
-      "metrics": [
-        {
-          "name": "Usage vs. LHH",
-          "value": "Pitch Run Value",
-          "percentile": 1
-        }
-      ]
-    },
-    "693855": {
-      "name": "Ian Seymour",
-      "position": "P",
-      "type": "pitching",
-      "metrics": [
-        {
-          "name": "Usage vs. LHH",
-          "value": "Pitch Run Value",
-          "percentile": 3
-        }
-      ]
-    },
-    "669261": {
-      "name": "Jack Suwinski",
-      "position": "RF",
-      "type": "hitting",
-      "metrics": [
-        {
-          "name": "Batting Run Value",
-          "value": "-8",
-          "percentile": 1
-        }
-      ]
-    },
-    "689200": {
-      "name": "Jacob Melton",
-      "position": "LF",
-      "type": "hitting",
-      "metrics": [
-        {
-          "name": "Batting Run Value",
-          "value": "-7",
-          "percentile": 1
-        }
-      ]
-    },
-    "699130": {
-      "name": "Jadher Areinamo",
-      "position": "2B",
-      "type": "hitting",
-      "metrics": [
-        {
-          "name": "Career Minors",
-          "value": "584",
-          "percentile": 43
-        },
-        {
-          "name": "Career Minors",
-          "value": ".285",
-          "percentile": 43
-        },
-        {
-          "name": "Career Minors",
-          "value": "122",
-          "percentile": 8
-        },
-        {
-          "name": "Career Minors",
-          "value": "DH",
-          "percentile": 29
-        },
-        {
-          "name": "2 Teams",
-          "value": "vs Left",
-          "percentile": 51
-        },
-        {
-          "name": "2 Teams",
-          "value": "",
-          "percentile": 70
-        },
-        {
-          "name": "Montgomery Biscuits",
-          "value": "April",
-          "percentile": 47
-        },
-        {
-          "name": "Montgomery Biscuits",
-          "value": "May",
-          "percentile": 93
-        },
-        {
-          "name": "Montgomery Biscuits",
-          "value": "June",
-          "percentile": 85
-        },
-        {
-          "name": "Montgomery Biscuits",
-          "value": "July",
-          "percentile": 68
-        },
-        {
-          "name": "2 Teams",
-          "value": "September",
-          "percentile": 49
-        },
-        {
-          "name": "Montgomery Biscuits",
-          "value": "181",
-          "percentile": 26
-        },
-        {
-          "name": "2 Teams",
-          "value": "136",
-          "percentile": 11
-        },
-        {
-          "name": "2 Teams",
-          "value": "Batting Second",
-          "percentile": 77
-        },
-        {
-          "name": "Montgomery Biscuits",
-          "value": "",
-          "percentile": 31
-        },
-        {
-          "name": "Montgomery Biscuits",
-          "value": "",
-          "percentile": 28
-        },
-        {
-          "name": "2 Teams",
-          "value": "Batting Fifth",
-          "percentile": 14
-        },
-        {
-          "name": "2 Teams",
-          "value": "Batting Sixth",
-          "percentile": 7
-        },
-        {
-          "name": "Durham Bulls",
-          "value": "Batting Seventh",
-          "percentile": 15
-        },
-        {
-          "name": "Durham Bulls",
-          "value": "Batting Eighth",
-          "percentile": 6
-        },
-        {
-          "name": "2 Teams",
-          "value": "",
-          "percentile": 39
-        },
-        {
-          "name": "Montgomery Biscuits",
-          "value": "Bases Loaded",
-          "percentile": 8
-        },
-        {
-          "name": "2 Teams",
-          "value": "Runner at 1st",
-          "percentile": 60
-        },
-        {
-          "name": "Montgomery Biscuits",
-          "value": "Runners at 1st & 2nd",
-          "percentile": 17
-        },
-        {
-          "name": "2 Teams",
-          "value": "Runners at 1st & 3rd",
-          "percentile": 7
-        },
-        {
-          "name": "2 Teams",
-          "value": "Runner at 2nd",
-          "percentile": 36
-        },
-        {
-          "name": "2 Teams",
-          "value": "Runners at 2nd & 3rd",
-          "percentile": 9
-        },
-        {
-          "name": "Montgomery Biscuits",
-          "value": "Runner at 3rd",
-          "percentile": 18
-        },
-        {
-          "name": "2 Teams",
-          "value": "Scoring Position",
-          "percentile": 95
-        },
-        {
-          "name": "2 Teams",
-          "value": "144",
-          "percentile": 15
-        },
-        {
-          "name": "2 Teams",
-          "value": "173",
-          "percentile": 22
-        },
-        {
-          "name": "2 Teams",
-          "value": "Day Games",
-          "percentile": 60
-        },
-        {
-          "name": "2 Teams",
-          "value": "264",
-          "percentile": 30
-        },
-        {
-          "name": "2 Teams",
-          "value": "Leading Off Inning",
-          "percentile": 72
-        },
-        {
-          "name": "2 Teams",
-          "value": "Late / Close",
-          "percentile": 38
-        },
-        {
-          "name": "2 Teams",
-          "value": "",
-          "percentile": 31
-        },
-        {
-          "name": "2 Teams",
-          "value": "112",
-          "percentile": 100
-        },
-        {
-          "name": "2 Teams",
-          "value": "",
-          "percentile": 24
-        },
-        {
-          "name": "2 Teams",
-          "value": "First Inning",
-          "percentile": 56
-        },
-        {
-          "name": "2 Teams",
-          "value": "Second Inning",
-          "percentile": 31
-        },
-        {
-          "name": "2 Teams",
-          "value": "Third Inning",
-          "percentile": 45
-        },
-        {
-          "name": "2 Teams",
-          "value": "Fourth Inning",
-          "percentile": 33
-        },
-        {
-          "name": "2 Teams",
-          "value": "Fifth Inning",
-          "percentile": 37
-        },
-        {
-          "name": "2 Teams",
-          "value": "Sixth Inning",
-          "percentile": 41
-        },
-        {
-          "name": "2 Teams",
-          "value": "Seventh Inning",
-          "percentile": 35
-        },
-        {
-          "name": "2 Teams",
-          "value": "Eighth Inning",
-          "percentile": 38
-        },
-        {
-          "name": "2 Teams",
-          "value": "Ninth Inning",
-          "percentile": 24
-        },
-        {
-          "name": "Montgomery Biscuits",
-          "value": "Extra Innings",
-          "percentile": 2
-        },
-        {
-          "name": "2026-04-15",
-          "value": "Montgomery Biscuits",
-          "percentile": 5
-        },
-        {
-          "name": "2026-04-16",
-          "value": "Montgomery Biscuits",
-          "percentile": 5
-        },
-        {
-          "name": "2026-04-18",
-          "value": "Montgomery Biscuits",
-          "percentile": 5
-        },
-        {
-          "name": "2026-04-19",
-          "value": "Montgomery Biscuits",
-          "percentile": 4
-        },
-        {
-          "name": "2026-04-21",
-          "value": "Pensacola Blue Wahoos",
-          "percentile": 4
-        },
-        {
-          "name": "2026-04-22",
-          "value": "Pensacola Blue Wahoos",
-          "percentile": 4
-        },
-        {
-          "name": "2026-04-23",
-          "value": "Montgomery Biscuits",
-          "percentile": 4
-        },
-        {
-          "name": "2026-04-25",
-          "value": "Pensacola Blue Wahoos",
-          "percentile": 4
-        },
-        {
-          "name": "2026-04-26",
-          "value": "Pensacola Blue Wahoos",
-          "percentile": 4
-        },
-        {
-          "name": "2026-04-29",
-          "value": "Montgomery Biscuits",
-          "percentile": 5
-        },
-        {
-          "name": "2026-04-30",
-          "value": "Montgomery Biscuits",
-          "percentile": 3
-        },
-        {
-          "name": "April",
-          "value": "",
-          "percentile": 47
-        },
-        {
-          "name": "2026-05-02",
-          "value": "Montgomery Biscuits",
-          "percentile": 4
-        },
-        {
-          "name": "2026-05-03",
-          "value": "Montgomery Biscuits",
-          "percentile": 6
-        },
-        {
-          "name": "2026-05-05",
-          "value": "Chattanooga Lookouts",
-          "percentile": 5
-        },
-        {
-          "name": "2026-05-06",
-          "value": "Chattanooga Lookouts",
-          "percentile": 4
-        },
-        {
-          "name": "2026-05-07",
-          "value": "Chattanooga Lookouts",
-          "percentile": 4
-        },
-        {
-          "name": "2026-05-08",
-          "value": "Chattanooga Lookouts",
-          "percentile": 4
-        },
-        {
-          "name": "2026-05-09",
-          "value": "Chattanooga Lookouts",
-          "percentile": 5
-        },
-        {
-          "name": "2026-05-12",
-          "value": "Biloxi Shuckers",
-          "percentile": 4
-        },
-        {
-          "name": "2026-05-13",
-          "value": "Biloxi Shuckers",
-          "percentile": 4
-        },
-        {
-          "name": "2026-05-14",
-          "value": "Biloxi Shuckers",
-          "percentile": 5
-        },
-        {
-          "name": "2026-05-15",
-          "value": "Biloxi Shuckers",
-          "percentile": 5
-        },
-        {
-          "name": "2026-05-17",
-          "value": "Biloxi Shuckers",
-          "percentile": 4
-        },
-        {
-          "name": "2026-05-19",
-          "value": "Montgomery Biscuits",
-          "percentile": 4
-        },
-        {
-          "name": "2026-05-20",
-          "value": "Montgomery Biscuits",
-          "percentile": 5
-        },
-        {
-          "name": "2026-05-22",
-          "value": "Montgomery Biscuits",
-          "percentile": 4
-        },
-        {
-          "name": "2026-05-23",
-          "value": "Montgomery Biscuits",
-          "percentile": 3
-        },
-        {
-          "name": "2026-05-24",
-          "value": "Montgomery Biscuits",
-          "percentile": 5
-        },
-        {
-          "name": "2026-05-27",
-          "value": "Rocket City Trash Pandas",
-          "percentile": 4
-        },
-        {
-          "name": "2026-05-28",
-          "value": "Rocket City Trash Pandas",
-          "percentile": 3
-        },
-        {
-          "name": "2026-05-28",
-          "value": "Rocket City Trash Pandas",
-          "percentile": 3
-        },
-        {
-          "name": "2026-05-29",
-          "value": "Rocket City Trash Pandas",
-          "percentile": 4
-        },
-        {
-          "name": "2026-05-31",
-          "value": "Rocket City Trash Pandas",
-          "percentile": 4
-        },
-        {
-          "name": "May",
-          "value": "",
-          "percentile": 93
-        },
-        {
-          "name": "2026-06-03",
-          "value": "Montgomery Biscuits",
-          "percentile": 4
-        },
-        {
-          "name": "2026-06-04",
-          "value": "Montgomery Biscuits",
-          "percentile": 3
-        },
-        {
-          "name": "2026-06-04",
-          "value": "Montgomery Biscuits",
-          "percentile": 3
-        },
-        {
-          "name": "2026-06-06",
-          "value": "Montgomery Biscuits",
-          "percentile": 5
-        },
-        {
-          "name": "2026-06-07",
-          "value": "Montgomery Biscuits",
-          "percentile": 4
-        },
-        {
-          "name": "2026-06-09",
-          "value": "Knoxville Smokies",
-          "percentile": 4
-        },
-        {
-          "name": "2026-06-13",
-          "value": "Knoxville Smokies",
-          "percentile": 4
-        },
-        {
-          "name": "2026-06-14",
-          "value": "Knoxville Smokies",
-          "percentile": 4
-        },
-        {
-          "name": "2026-06-16",
-          "value": "Montgomery Biscuits",
-          "percentile": 4
-        },
-        {
-          "name": "2026-06-17",
-          "value": "Montgomery Biscuits",
-          "percentile": 5
-        },
-        {
-          "name": "2026-06-18",
-          "value": "Montgomery Biscuits",
-          "percentile": 5
-        },
-        {
-          "name": "2026-06-19",
-          "value": "Montgomery Biscuits",
-          "percentile": 5
-        },
-        {
-          "name": "2026-06-20",
-          "value": "Montgomery Biscuits",
-          "percentile": 4
-        },
-        {
-          "name": "2026-06-21",
-          "value": "Montgomery Biscuits",
-          "percentile": 5
-        },
-        {
-          "name": "2026-06-23",
-          "value": "Biloxi Shuckers",
-          "percentile": 4
-        },
-        {
-          "name": "2026-06-24",
-          "value": "Biloxi Shuckers",
-          "percentile": 5
-        },
-        {
-          "name": "2026-06-26",
-          "value": "Biloxi Shuckers",
-          "percentile": 4
-        },
-        {
-          "name": "2026-06-26",
-          "value": "Biloxi Shuckers",
-          "percentile": 4
-        },
-        {
-          "name": "2026-06-27",
-          "value": "Biloxi Shuckers",
-          "percentile": 4
-        },
-        {
-          "name": "2026-06-30",
-          "value": "Montgomery Biscuits",
-          "percentile": 5
-        },
-        {
-          "name": "June",
-          "value": "",
-          "percentile": 85
-        },
-        {
-          "name": "2026-07-01",
-          "value": "Montgomery Biscuits",
-          "percentile": 5
-        },
-        {
-          "name": "2026-07-02",
-          "value": "Montgomery Biscuits",
-          "percentile": 5
-        },
-        {
-          "name": "2026-07-03",
-          "value": "Montgomery Biscuits",
-          "percentile": 3
-        },
-        {
-          "name": "2026-07-04",
-          "value": "Montgomery Biscuits",
-          "percentile": 5
-        },
-        {
-          "name": "2026-07-07",
-          "value": "Montgomery Biscuits",
-          "percentile": 5
-        },
-        {
-          "name": "2026-07-08",
-          "value": "Montgomery Biscuits",
-          "percentile": 5
-        },
-        {
-          "name": "2026-07-09",
-          "value": "Montgomery Biscuits",
-          "percentile": 4
-        },
-        {
-          "name": "2026-07-10",
-          "value": "Montgomery Biscuits",
-          "percentile": 5
-        },
-        {
-          "name": "2026-07-11",
-          "value": "Montgomery Biscuits",
-          "percentile": 4
-        },
-        {
-          "name": "2026-07-12",
-          "value": "Montgomery Biscuits",
-          "percentile": 4
-        },
-        {
-          "name": "2026-07-17",
-          "value": "Knoxville Smokies",
-          "percentile": 4
-        },
-        {
-          "name": "2026-07-18",
-          "value": "Knoxville Smokies",
-          "percentile": 4
-        },
-        {
-          "name": "2026-07-21",
-          "value": "Birmingham Barons",
-          "percentile": 5
-        },
-        {
-          "name": "2026-07-22",
-          "value": "Birmingham Barons",
-          "percentile": 4
-        },
-        {
-          "name": "2026-07-24",
-          "value": "Birmingham Barons",
-          "percentile": 5
-        },
-        {
-          "name": "2026-07-25",
-          "value": "Birmingham Barons",
-          "percentile": 1
-        },
-        {
-          "name": "July",
-          "value": "",
-          "percentile": 68
-        },
-        {
-          "name": "2026-09-02",
-          "value": "Montgomery Biscuits",
-          "percentile": 5
-        },
-        {
-          "name": "2026-09-03",
-          "value": "Montgomery Biscuits",
-          "percentile": 5
-        },
-        {
-          "name": "2026-09-05",
-          "value": "Durham Bulls",
-          "percentile": 4
-        },
-        {
-          "name": "2026-09-06",
-          "value": "Durham Bulls",
-          "percentile": 3
-        },
-        {
-          "name": "2026-09-07",
-          "value": "Nashville Sounds",
-          "percentile": 3
-        },
-        {
-          "name": "2026-09-09",
-          "value": "Nashville Sounds",
-          "percentile": 4
-        },
-        {
-          "name": "2026-09-10",
-          "value": "Nashville Sounds",
-          "percentile": 4
-        },
-        {
-          "name": "2026-09-11",
-          "value": "Nashville Sounds",
-          "percentile": 4
-        },
-        {
-          "name": "2026-09-12",
-          "value": "Nashville Sounds",
-          "percentile": 4
-        },
-        {
-          "name": "2026-09-15",
-          "value": "Durham Bulls",
-          "percentile": 3
-        },
-        {
-          "name": "2026-09-16",
-          "value": "Durham Bulls",
-          "percentile": 3
-        },
-        {
-          "name": "2026-09-18",
-          "value": "Durham Bulls",
-          "percentile": 3
-        },
-        {
-          "name": "2026-09-19",
-          "value": "Durham Bulls",
-          "percentile": 4
-        },
-        {
-          "name": "September",
-          "value": "",
-          "percentile": 39
-        },
-        {
-          "name": "September",
-          "value": "",
-          "percentile": 10
-        }
-      ]
-    },
-    "605488": {
-      "name": "Jeffrey Springs",
-      "position": "P",
-      "type": "pitching",
-      "metrics": [
-        {
-          "name": "Usage vs. LHH",
-          "value": "Pitch Run Value",
-          "percentile": 1
         }
       ]
     },
@@ -1401,37 +66,15 @@
         }
       ]
     },
-    "666018": {
-      "name": "Jonathan Aranda",
-      "position": "1B",
-      "type": "hitting",
+    "605156": {
+      "name": "Aaron Brooks",
+      "position": "P",
+      "type": "pitching",
       "metrics": [
         {
-          "name": "5",
-          "value": "52",
-          "percentile": 84
-        },
-        {
-          "name": "Batting Run Value",
-          "value": "Baserunning Run Value",
-          "percentile": 18
-        }
-      ]
-    },
-    "676356": {
-      "name": "Jonny DeLuca",
-      "position": "RF",
-      "type": "hitting",
-      "metrics": [
-        {
-          "name": "59",
-          "value": "92",
-          "percentile": 52
-        },
-        {
-          "name": "Batting Run Value",
-          "value": "Baserunning Run Value",
-          "percentile": 3
+          "name": "Usage vs. LHH",
+          "value": "Pitch Run Value",
+          "percentile": 0
         }
       ]
     },
@@ -1452,27 +95,157 @@
         }
       ]
     },
-    "700652": {
-      "name": "Kenny Piper",
-      "position": "C",
-      "type": "hitting",
-      "metrics": [
-        {
-          "name": "Batting Run Value",
-          "value": "Baserunning Run Value",
-          "percentile": 0
-        }
-      ]
-    },
-    "687330": {
-      "name": "Kevin Kelly",
+    "664076": {
+      "name": "Garrett Cleavinger",
       "position": "P",
       "type": "pitching",
       "metrics": [
         {
           "name": "Usage vs. LHH",
           "value": "Pitch Run Value",
-          "percentile": 9
+          "percentile": 2
+        }
+      ]
+    },
+    "702047": {
+      "name": "Alex Cook",
+      "position": "P",
+      "type": "pitching",
+      "metrics": [
+        {
+          "name": "Usage vs. LHH",
+          "value": "Pitch Run Value",
+          "percentile": 1
+        }
+      ]
+    },
+    "676356": {
+      "name": "Jonny DeLuca",
+      "position": "RF",
+      "type": "hitting",
+      "metrics": [
+        {
+          "name": "59",
+          "value": "92",
+          "percentile": 52
+        },
+        {
+          "name": "Batting Run Value",
+          "value": "Baserunning Run Value",
+          "percentile": 3
+        }
+      ]
+    },
+    "650490": {
+      "name": "Yandy Díaz",
+      "position": "DH",
+      "type": "hitting",
+      "metrics": [
+        {
+          "name": "13",
+          "value": "",
+          "percentile": 91
+        },
+        {
+          "name": "Batting Run Value",
+          "value": "Baserunning Run Value",
+          "percentile": 24
+        }
+      ]
+    },
+    "686554": {
+      "name": "Oliver Dunn",
+      "position": "3B",
+      "type": "hitting",
+      "metrics": [
+        {
+          "name": "Batting Run Value",
+          "value": "-2",
+          "percentile": 0
+        }
+      ]
+    },
+    "669438": {
+      "name": "Mason Englert",
+      "position": "P",
+      "type": "pitching",
+      "metrics": [
+        {
+          "name": "Usage vs. LHH",
+          "value": "Pitch Run Value",
+          "percentile": 2
+        }
+      ]
+    },
+    "676439": {
+      "name": "Hunter Feduccia",
+      "position": "C",
+      "type": "hitting",
+      "metrics": [
+        {
+          "name": "Batting Run Value",
+          "value": "-4",
+          "percentile": 2
+        }
+      ]
+    },
+    "663743": {
+      "name": "Nick Fortes",
+      "position": "C",
+      "type": "hitting",
+      "metrics": [
+        {
+          "name": "Batting Run Value",
+          "value": "-5",
+          "percentile": 1
+        }
+      ]
+    },
+    "641584": {
+      "name": "Jake Fraley",
+      "position": "RF",
+      "type": "hitting",
+      "metrics": [
+        {
+          "name": "Batting Run Value",
+          "value": "-2",
+          "percentile": 0
+        }
+      ]
+    },
+    "672782": {
+      "name": "Yoendrys Gómez",
+      "position": "P",
+      "type": "pitching",
+      "metrics": [
+        {
+          "name": "Usage vs. LHH",
+          "value": "Pitch Run Value",
+          "percentile": 2
+        }
+      ]
+    },
+    "675627": {
+      "name": "Michael Grove",
+      "position": "P",
+      "type": "pitching",
+      "metrics": [
+        {
+          "name": "Usage vs. LHH",
+          "value": "Pitch Run Value",
+          "percentile": 1
+        }
+      ]
+    },
+    "669169": {
+      "name": "Jonathan Heasley",
+      "position": "P",
+      "type": "pitching",
+      "metrics": [
+        {
+          "name": "Usage vs. LHH",
+          "value": "Pitch Run Value",
+          "percentile": 0
         }
       ]
     },
@@ -1493,8 +266,20 @@
         }
       ]
     },
-    "655889": {
-      "name": "Manuel Rodríguez",
+    "811315": {
+      "name": "Brody Hopkins",
+      "position": "P",
+      "type": "pitching",
+      "metrics": [
+        {
+          "name": "Usage vs. LHH",
+          "value": "Pitch Run Value",
+          "percentile": 0
+        }
+      ]
+    },
+    "643377": {
+      "name": "Griffin Jax",
       "position": "P",
       "type": "pitching",
       "metrics": [
@@ -1505,8 +290,68 @@
         }
       ]
     },
-    "669438": {
-      "name": "Mason Englert",
+    "694494": {
+      "name": "Ty Johnson",
+      "position": "P",
+      "type": "pitching",
+      "metrics": [
+        {
+          "name": "Usage vs. LHH",
+          "value": "Pitch Run Value",
+          "percentile": 0
+        }
+      ]
+    },
+    "687330": {
+      "name": "Kevin Kelly",
+      "position": "P",
+      "type": "pitching",
+      "metrics": [
+        {
+          "name": "Usage vs. LHH",
+          "value": "Pitch Run Value",
+          "percentile": 9
+        }
+      ]
+    },
+    "518886": {
+      "name": "Craig Kimbrel",
+      "position": "P",
+      "type": "pitching",
+      "metrics": [
+        {
+          "name": "Usage vs. LHH",
+          "value": "Pitch Run Value",
+          "percentile": 3
+        }
+      ]
+    },
+    "668984": {
+      "name": "Casey Legumina",
+      "position": "P",
+      "type": "pitching",
+      "metrics": [
+        {
+          "name": "Usage vs. LHH",
+          "value": "Pitch Run Value",
+          "percentile": 5
+        }
+      ]
+    },
+    "663611": {
+      "name": "Nick Madrigal",
+      "position": "3B",
+      "type": "hitting",
+      "metrics": [
+        {
+          "name": "Batting Run Value",
+          "value": "Baserunning Run Value",
+          "percentile": 0
+        }
+      ]
+    },
+    "694680": {
+      "name": "Trevor Martin",
       "position": "P",
       "type": "pitching",
       "metrics": [
@@ -1517,15 +362,80 @@
         }
       ]
     },
-    "571510": {
-      "name": "Matthew Boyd",
+    "607259": {
+      "name": "Nick Martinez",
       "position": "P",
       "type": "pitching",
       "metrics": [
         {
           "name": "Usage vs. LHH",
           "value": "Pitch Run Value",
-          "percentile": 6
+          "percentile": 2
+        }
+      ]
+    },
+    "622761": {
+      "name": "Jorge Mateo",
+      "position": "SS",
+      "type": "hitting",
+      "metrics": [
+        {
+          "name": "Batting Run Value",
+          "value": "-11",
+          "percentile": 3
+        }
+      ]
+    },
+    "571927": {
+      "name": "Steven Matz",
+      "position": "P",
+      "type": "pitching",
+      "metrics": [
+        {
+          "name": "Usage vs. LHH",
+          "value": "Pitch Run Value",
+          "percentile": 5
+        }
+      ]
+    },
+    "663556": {
+      "name": "Shane McClanahan",
+      "position": "P",
+      "type": "pitching",
+      "metrics": [
+        {
+          "name": "Usage vs. LHH",
+          "value": "Pitch Run Value",
+          "percentile": 2
+        }
+      ]
+    },
+    "683748": {
+      "name": "Victor Mesa Jr.",
+      "position": "RF",
+      "type": "hitting",
+      "metrics": [
+        {
+          "name": "Batting Run Value",
+          "value": "Baserunning Run Value",
+          "percentile": 9
+        }
+      ]
+    },
+    "656775": {
+      "name": "Cedric Mullins",
+      "position": "CF",
+      "type": "hitting",
+      "metrics": [
+        {
+          "name": "19",
+          "value": "90",
+          "percentile": 12
+        },
+        {
+          "name": "Batting Run Value",
+          "value": "-12",
+          "percentile": 10
         }
       ]
     },
@@ -1546,8 +456,56 @@
         }
       ]
     },
-    "686752": {
-      "name": "Ryan Pepiot",
+    "642547": {
+      "name": "Freddy Peralta",
+      "position": "P",
+      "type": "pitching",
+      "metrics": [
+        {
+          "name": "Usage vs. LHH",
+          "value": "Pitch Run Value",
+          "percentile": 3
+        }
+      ]
+    },
+    "700652": {
+      "name": "Kenny Piper",
+      "position": "C",
+      "type": "hitting",
+      "metrics": [
+        {
+          "name": "Batting Run Value",
+          "value": "Baserunning Run Value",
+          "percentile": 0
+        }
+      ]
+    },
+    "656876": {
+      "name": "Drew Rasmussen",
+      "position": "P",
+      "type": "pitching",
+      "metrics": [
+        {
+          "name": "Usage vs. LHH",
+          "value": "Pitch Run Value",
+          "percentile": 8
+        }
+      ]
+    },
+    "655889": {
+      "name": "Manuel Rodríguez",
+      "position": "P",
+      "type": "pitching",
+      "metrics": [
+        {
+          "name": "Usage vs. LHH",
+          "value": "Pitch Run Value",
+          "percentile": 1
+        }
+      ]
+    },
+    "688297": {
+      "name": "Chris Roycroft",
       "position": "P",
       "type": "pitching",
       "metrics": [
@@ -1555,6 +513,83 @@
           "name": "Usage vs. LHH",
           "value": "Pitch Run Value",
           "percentile": 5
+        }
+      ]
+    },
+    "669947": {
+      "name": "Jesse Scholtens",
+      "position": "P",
+      "type": "pitching",
+      "metrics": [
+        {
+          "name": "Usage vs. LHH",
+          "value": "Pitch Run Value",
+          "percentile": 2
+        }
+      ]
+    },
+    "693855": {
+      "name": "Ian Seymour",
+      "position": "P",
+      "type": "pitching",
+      "metrics": [
+        {
+          "name": "Usage vs. LHH",
+          "value": "Pitch Run Value",
+          "percentile": 3
+        }
+      ]
+    },
+    "802415": {
+      "name": "Chandler Simpson",
+      "position": "LF",
+      "type": "hitting",
+      "metrics": [
+        {
+          "name": "99",
+          "value": "67",
+          "percentile": 13
+        },
+        {
+          "name": "Batting Run Value",
+          "value": "-11",
+          "percentile": 8
+        }
+      ]
+    },
+    "596103": {
+      "name": "Austin Slater",
+      "position": "RF",
+      "type": "hitting",
+      "metrics": [
+        {
+          "name": "Batting Run Value",
+          "value": "-4",
+          "percentile": 1
+        }
+      ]
+    },
+    "686678": {
+      "name": "Chase Solesky",
+      "position": "P",
+      "type": "pitching",
+      "metrics": [
+        {
+          "name": "Usage vs. LHH",
+          "value": "Pitch Run Value",
+          "percentile": 0
+        }
+      ]
+    },
+    "642121": {
+      "name": "Cole Sulser",
+      "position": "P",
+      "type": "pitching",
+      "metrics": [
+        {
+          "name": "Usage vs. LHH",
+          "value": "Pitch Run Value",
+          "percentile": 10
         }
       ]
     },
@@ -1566,30 +601,6 @@
         {
           "name": "Batting Run Value",
           "value": "Baserunning Run Value",
-          "percentile": 5
-        }
-      ]
-    },
-    "663556": {
-      "name": "Shane McClanahan",
-      "position": "P",
-      "type": "pitching",
-      "metrics": [
-        {
-          "name": "Usage vs. LHH",
-          "value": "Pitch Run Value",
-          "percentile": 2
-        }
-      ]
-    },
-    "571927": {
-      "name": "Steven Matz",
-      "position": "P",
-      "type": "pitching",
-      "metrics": [
-        {
-          "name": "Usage vs. LHH",
-          "value": "Pitch Run Value",
           "percentile": 5
         }
       ]
@@ -1611,8 +622,8 @@
         }
       ]
     },
-    "694494": {
-      "name": "Ty Johnson",
+    "681806": {
+      "name": "Andrew Wantz",
       "position": "P",
       "type": "pitching",
       "metrics": [
@@ -1635,904 +646,39 @@
         }
       ]
     },
-    "683748": {
-      "name": "Victor Mesa Jr.",
-      "position": "RF",
+    "700246": {
+      "name": "Carson Williams",
+      "position": "SS",
       "type": "hitting",
       "metrics": [
         {
           "name": "Batting Run Value",
-          "value": "Baserunning Run Value",
-          "percentile": 9
-        }
-      ]
-    },
-    "800060": {
-      "name": "Xavier Isaac",
-      "position": "1B",
-      "type": "hitting",
-      "metrics": [
-        {
-          "name": "Career Minors",
-          "value": "334",
-          "percentile": 73
-        },
-        {
-          "name": "Career Minors",
-          "value": ".261",
-          "percentile": 73
-        },
-        {
-          "name": "Career Minors",
-          "value": "334",
-          "percentile": 62
-        },
-        {
-          "name": "Career Minors",
-          "value": "0.0",
+          "value": "-5",
           "percentile": 0
-        },
-        {
-          "name": "2 Teams",
-          "value": "101",
-          "percentile": 80
-        },
-        {
-          "name": "2 Teams",
-          "value": "",
-          "percentile": 85
-        },
-        {
-          "name": "Montgomery Biscuits",
-          "value": "April",
-          "percentile": 79
-        },
-        {
-          "name": "Montgomery Biscuits",
-          "value": "May",
-          "percentile": 100
-        },
-        {
-          "name": "Montgomery Biscuits",
-          "value": "June",
-          "percentile": 89
-        },
-        {
-          "name": "Montgomery Biscuits",
-          "value": "July",
-          "percentile": 76
-        },
-        {
-          "name": "2 Teams",
-          "value": "August",
-          "percentile": 97
-        },
-        {
-          "name": "Durham Bulls",
-          "value": "September",
-          "percentile": 59
-        },
-        {
-          "name": "Montgomery Biscuits",
-          "value": "198",
-          "percentile": 38
-        },
-        {
-          "name": "2 Teams",
-          "value": "198",
-          "percentile": 50
-        },
-        {
-          "name": "2 Teams",
-          "value": "Batting Second",
-          "percentile": 47
-        },
-        {
-          "name": "2 Teams",
-          "value": "",
-          "percentile": 34
-        },
-        {
-          "name": "2 Teams",
-          "value": "Batting Fourth",
-          "percentile": 93
-        },
-        {
-          "name": "2 Teams",
-          "value": "Batting Fifth",
-          "percentile": 96
-        },
-        {
-          "name": "2 Teams",
-          "value": "Batting Sixth",
-          "percentile": 44
-        },
-        {
-          "name": "Durham Bulls",
-          "value": "Batting Seventh",
-          "percentile": 11
-        },
-        {
-          "name": "Montgomery Biscuits",
-          "value": "Batting Ninth",
-          "percentile": 1
-        },
-        {
-          "name": "2 Teams",
-          "value": "",
-          "percentile": 56
-        },
-        {
-          "name": "Montgomery Biscuits",
-          "value": "Bases Loaded",
-          "percentile": 12
-        },
-        {
-          "name": "2 Teams",
-          "value": "Runner at 1st",
-          "percentile": 82
-        },
-        {
-          "name": "2 Teams",
-          "value": "Runners at 1st & 2nd",
-          "percentile": 25
-        },
-        {
-          "name": "2 Teams",
-          "value": "Runners at 1st & 3rd",
-          "percentile": 14
-        },
-        {
-          "name": "2 Teams",
-          "value": "Runner at 2nd",
-          "percentile": 57
-        },
-        {
-          "name": "2 Teams",
-          "value": "Runners at 2nd & 3rd",
-          "percentile": 18
-        },
-        {
-          "name": "Montgomery Biscuits",
-          "value": "Runner at 3rd",
-          "percentile": 22
-        },
-        {
-          "name": "2 Teams",
-          "value": "",
-          "percentile": 28
-        },
-        {
-          "name": "2 Teams",
-          "value": "192",
-          "percentile": 45
-        },
-        {
-          "name": "2 Teams",
-          "value": "204",
-          "percentile": 43
-        },
-        {
-          "name": "2 Teams",
-          "value": "Day Games",
-          "percentile": 83
-        },
-        {
-          "name": "2 Teams",
-          "value": "326",
-          "percentile": 73
-        },
-        {
-          "name": "2 Teams",
-          "value": "101",
-          "percentile": 79
-        },
-        {
-          "name": "2 Teams",
-          "value": "Late / Close",
-          "percentile": 44
-        },
-        {
-          "name": "2 Teams",
-          "value": "",
-          "percentile": 37
-        },
-        {
-          "name": "2 Teams",
-          "value": "",
-          "percentile": 30
-        },
-        {
-          "name": "2 Teams",
-          "value": "",
-          "percentile": 35
-        },
-        {
-          "name": "2 Teams",
-          "value": "First Inning",
-          "percentile": 80
-        },
-        {
-          "name": "2 Teams",
-          "value": "Second Inning",
-          "percentile": 41
-        },
-        {
-          "name": "2 Teams",
-          "value": "Third Inning",
-          "percentile": 63
-        },
-        {
-          "name": "2 Teams",
-          "value": "Fourth Inning",
-          "percentile": 53
-        },
-        {
-          "name": "2 Teams",
-          "value": "Fifth Inning",
-          "percentile": 50
-        },
-        {
-          "name": "2 Teams",
-          "value": "Sixth Inning",
-          "percentile": 64
-        },
-        {
-          "name": "2 Teams",
-          "value": "Seventh Inning",
-          "percentile": 56
-        },
-        {
-          "name": "2 Teams",
-          "value": "Eighth Inning",
-          "percentile": 52
-        },
-        {
-          "name": "2 Teams",
-          "value": "Ninth Inning",
-          "percentile": 35
-        },
-        {
-          "name": "Montgomery Biscuits",
-          "value": "Extra Innings",
-          "percentile": 7
-        },
-        {
-          "name": "2026-04-07",
-          "value": "Columbus Clingstones",
-          "percentile": 5
-        },
-        {
-          "name": "2026-04-09",
-          "value": "Columbus Clingstones",
-          "percentile": 5
-        },
-        {
-          "name": "2026-04-10",
-          "value": "Columbus Clingstones",
-          "percentile": 4
-        },
-        {
-          "name": "2026-04-11",
-          "value": "Columbus Clingstones",
-          "percentile": 4
-        },
-        {
-          "name": "2026-04-12",
-          "value": "Columbus Clingstones",
-          "percentile": 6
-        },
-        {
-          "name": "2026-04-14",
-          "value": "Montgomery Biscuits",
-          "percentile": 4
-        },
-        {
-          "name": "2026-04-15",
-          "value": "Montgomery Biscuits",
-          "percentile": 5
-        },
-        {
-          "name": "2026-04-16",
-          "value": "Montgomery Biscuits",
-          "percentile": 4
-        },
-        {
-          "name": "2026-04-17",
-          "value": "Montgomery Biscuits",
-          "percentile": 5
-        },
-        {
-          "name": "2026-04-19",
-          "value": "Montgomery Biscuits",
-          "percentile": 4
-        },
-        {
-          "name": "2026-04-21",
-          "value": "Pensacola Blue Wahoos",
-          "percentile": 4
-        },
-        {
-          "name": "2026-04-22",
-          "value": "Pensacola Blue Wahoos",
-          "percentile": 3
-        },
-        {
-          "name": "2026-04-23",
-          "value": "Pensacola Blue Wahoos",
-          "percentile": 4
-        },
-        {
-          "name": "2026-04-24",
-          "value": "Pensacola Blue Wahoos",
-          "percentile": 4
-        },
-        {
-          "name": "2026-04-25",
-          "value": "Pensacola Blue Wahoos",
-          "percentile": 4
-        },
-        {
-          "name": "2026-04-26",
-          "value": "Pensacola Blue Wahoos",
-          "percentile": 4
-        },
-        {
-          "name": "2026-04-29",
-          "value": "Montgomery Biscuits",
-          "percentile": 4
-        },
-        {
-          "name": "2026-04-30",
-          "value": "Montgomery Biscuits",
-          "percentile": 3
-        },
-        {
-          "name": "2026-04-30",
-          "value": "Montgomery Biscuits",
-          "percentile": 3
-        },
-        {
-          "name": "April",
-          "value": "",
-          "percentile": 79
-        },
-        {
-          "name": "2026-05-02",
-          "value": "Montgomery Biscuits",
-          "percentile": 3
-        },
-        {
-          "name": "2026-05-02",
-          "value": "Montgomery Biscuits",
-          "percentile": 4
-        },
-        {
-          "name": "2026-05-05",
-          "value": "Chattanooga Lookouts",
-          "percentile": 5
-        },
-        {
-          "name": "2026-05-06",
-          "value": "Chattanooga Lookouts",
-          "percentile": 4
-        },
-        {
-          "name": "2026-05-08",
-          "value": "Chattanooga Lookouts",
-          "percentile": 4
-        },
-        {
-          "name": "2026-05-09",
-          "value": "Chattanooga Lookouts",
-          "percentile": 5
-        },
-        {
-          "name": "2026-05-10",
-          "value": "Chattanooga Lookouts",
-          "percentile": 5
-        },
-        {
-          "name": "2026-05-12",
-          "value": "Biloxi Shuckers",
-          "percentile": 4
-        },
-        {
-          "name": "2026-05-13",
-          "value": "Biloxi Shuckers",
-          "percentile": 4
-        },
-        {
-          "name": "2026-05-14",
-          "value": "Biloxi Shuckers",
-          "percentile": 5
-        },
-        {
-          "name": "2026-05-15",
-          "value": "Biloxi Shuckers",
-          "percentile": 5
-        },
-        {
-          "name": "2026-05-16",
-          "value": "Biloxi Shuckers",
-          "percentile": 5
-        },
-        {
-          "name": "2026-05-17",
-          "value": "Biloxi Shuckers",
-          "percentile": 4
-        },
-        {
-          "name": "2026-05-19",
-          "value": "Montgomery Biscuits",
-          "percentile": 4
-        },
-        {
-          "name": "2026-05-20",
-          "value": "Montgomery Biscuits",
-          "percentile": 5
-        },
-        {
-          "name": "2026-05-22",
-          "value": "Montgomery Biscuits",
-          "percentile": 4
-        },
-        {
-          "name": "2026-05-23",
-          "value": "Montgomery Biscuits",
-          "percentile": 3
-        },
-        {
-          "name": "2026-05-24",
-          "value": "Montgomery Biscuits",
-          "percentile": 5
-        },
-        {
-          "name": "2026-05-27",
-          "value": "Rocket City Trash Pandas",
-          "percentile": 4
-        },
-        {
-          "name": "2026-05-28",
-          "value": "Rocket City Trash Pandas",
-          "percentile": 3
-        },
-        {
-          "name": "2026-05-28",
-          "value": "Rocket City Trash Pandas",
-          "percentile": 3
-        },
-        {
-          "name": "2026-05-29",
-          "value": "Rocket City Trash Pandas",
-          "percentile": 4
-        },
-        {
-          "name": "2026-05-30",
-          "value": "Rocket City Trash Pandas",
-          "percentile": 4
-        },
-        {
-          "name": "2026-05-31",
-          "value": "Rocket City Trash Pandas",
-          "percentile": 4
-        },
-        {
-          "name": "May",
-          "value": "",
-          "percentile": 100
-        },
-        {
-          "name": "2026-06-03",
-          "value": "Montgomery Biscuits",
-          "percentile": 4
-        },
-        {
-          "name": "2026-06-04",
-          "value": "Montgomery Biscuits",
-          "percentile": 3
-        },
-        {
-          "name": "2026-06-04",
-          "value": "Montgomery Biscuits",
-          "percentile": 3
-        },
-        {
-          "name": "2026-06-05",
-          "value": "Montgomery Biscuits",
-          "percentile": 4
-        },
-        {
-          "name": "2026-06-06",
-          "value": "Montgomery Biscuits",
-          "percentile": 5
-        },
-        {
-          "name": "2026-06-09",
-          "value": "Knoxville Smokies",
-          "percentile": 4
-        },
-        {
-          "name": "2026-06-10",
-          "value": "Knoxville Smokies",
-          "percentile": 4
-        },
-        {
-          "name": "2026-06-10",
-          "value": "Montgomery Biscuits",
-          "percentile": 4
-        },
-        {
-          "name": "2026-06-11",
-          "value": "Knoxville Smokies",
-          "percentile": 5
-        },
-        {
-          "name": "2026-06-12",
-          "value": "Knoxville Smokies",
-          "percentile": 5
-        },
-        {
-          "name": "2026-06-13",
-          "value": "Knoxville Smokies",
-          "percentile": 4
-        },
-        {
-          "name": "2026-06-14",
-          "value": "Knoxville Smokies",
-          "percentile": 1
-        },
-        {
-          "name": "2026-06-16",
-          "value": "Montgomery Biscuits",
-          "percentile": 4
-        },
-        {
-          "name": "2026-06-17",
-          "value": "Montgomery Biscuits",
-          "percentile": 5
-        },
-        {
-          "name": "2026-06-18",
-          "value": "Montgomery Biscuits",
-          "percentile": 5
-        },
-        {
-          "name": "2026-06-19",
-          "value": "Montgomery Biscuits",
-          "percentile": 5
-        },
-        {
-          "name": "2026-06-20",
-          "value": "Montgomery Biscuits",
-          "percentile": 4
-        },
-        {
-          "name": "2026-06-23",
-          "value": "Biloxi Shuckers",
-          "percentile": 4
-        },
-        {
-          "name": "2026-06-24",
-          "value": "Biloxi Shuckers",
-          "percentile": 4
-        },
-        {
-          "name": "2026-06-26",
-          "value": "Biloxi Shuckers",
-          "percentile": 3
-        },
-        {
-          "name": "2026-06-28",
-          "value": "Biloxi Shuckers",
-          "percentile": 4
-        },
-        {
-          "name": "2026-06-30",
-          "value": "Montgomery Biscuits",
-          "percentile": 5
-        },
-        {
-          "name": "June",
-          "value": "",
-          "percentile": 89
-        },
-        {
-          "name": "2026-07-02",
-          "value": "Montgomery Biscuits",
-          "percentile": 5
-        },
-        {
-          "name": "2026-07-03",
-          "value": "Montgomery Biscuits",
-          "percentile": 3
-        },
-        {
-          "name": "2026-07-04",
-          "value": "Montgomery Biscuits",
-          "percentile": 4
-        },
-        {
-          "name": "2026-07-05",
-          "value": "Montgomery Biscuits",
-          "percentile": 4
-        },
-        {
-          "name": "2026-07-07",
-          "value": "Montgomery Biscuits",
-          "percentile": 5
-        },
-        {
-          "name": "2026-07-08",
-          "value": "Montgomery Biscuits",
-          "percentile": 5
-        },
-        {
-          "name": "2026-07-10",
-          "value": "Montgomery Biscuits",
-          "percentile": 5
-        },
-        {
-          "name": "2026-07-11",
-          "value": "Montgomery Biscuits",
-          "percentile": 4
-        },
-        {
-          "name": "2026-07-12",
-          "value": "Montgomery Biscuits",
-          "percentile": 4
-        },
-        {
-          "name": "2026-07-17",
-          "value": "Knoxville Smokies",
-          "percentile": 4
-        },
-        {
-          "name": "2026-07-18",
-          "value": "Knoxville Smokies",
-          "percentile": 4
-        },
-        {
-          "name": "2026-07-21",
-          "value": "Birmingham Barons",
-          "percentile": 5
-        },
-        {
-          "name": "2026-07-26",
-          "value": "Birmingham Barons",
-          "percentile": 4
-        },
-        {
-          "name": "2026-07-28",
-          "value": "Montgomery Biscuits",
-          "percentile": 5
-        },
-        {
-          "name": "2026-07-29",
-          "value": "Montgomery Biscuits",
-          "percentile": 5
-        },
-        {
-          "name": "2026-07-30",
-          "value": "Montgomery Biscuits",
-          "percentile": 5
-        },
-        {
-          "name": "2026-07-31",
-          "value": "Montgomery Biscuits",
-          "percentile": 5
-        },
-        {
-          "name": "July",
-          "value": "",
-          "percentile": 76
-        },
-        {
-          "name": "2026-08-02",
-          "value": "Montgomery Biscuits",
-          "percentile": 6
-        },
-        {
-          "name": "2026-08-04",
-          "value": "Montgomery Biscuits",
-          "percentile": 5
-        },
-        {
-          "name": "2026-08-05",
-          "value": "Montgomery Biscuits",
-          "percentile": 4
-        },
-        {
-          "name": "2026-08-07",
-          "value": "Montgomery Biscuits",
-          "percentile": 5
-        },
-        {
-          "name": "2026-08-08",
-          "value": "Montgomery Biscuits",
-          "percentile": 4
-        },
-        {
-          "name": "2026-08-09",
-          "value": "Montgomery Biscuits",
-          "percentile": 7
-        },
-        {
-          "name": "2026-08-11",
-          "value": "Chattanooga Lookouts",
-          "percentile": 5
-        },
-        {
-          "name": "2026-08-12",
-          "value": "Chattanooga Lookouts",
-          "percentile": 5
-        },
-        {
-          "name": "2026-08-13",
-          "value": "Chattanooga Lookouts",
-          "percentile": 5
-        },
-        {
-          "name": "2026-08-14",
-          "value": "Chattanooga Lookouts",
-          "percentile": 4
-        },
-        {
-          "name": "2026-08-15",
-          "value": "Chattanooga Lookouts",
-          "percentile": 4
-        },
-        {
-          "name": "2026-08-16",
-          "value": "Chattanooga Lookouts",
-          "percentile": 5
-        },
-        {
-          "name": "2026-08-18",
-          "value": "Montgomery Biscuits",
-          "percentile": 5
-        },
-        {
-          "name": "2026-08-19",
-          "value": "Montgomery Biscuits",
-          "percentile": 4
-        },
-        {
-          "name": "2026-08-20",
-          "value": "Montgomery Biscuits",
-          "percentile": 4
-        },
-        {
-          "name": "2026-08-21",
-          "value": "Montgomery Biscuits",
-          "percentile": 5
-        },
-        {
-          "name": "2026-08-23",
-          "value": "Montgomery Biscuits",
-          "percentile": 4
-        },
-        {
-          "name": "2026-08-25",
-          "value": "Norfolk Tides",
-          "percentile": 3
-        },
-        {
-          "name": "2026-08-26",
-          "value": "Norfolk Tides",
-          "percentile": 5
-        },
-        {
-          "name": "2026-08-27",
-          "value": "Norfolk Tides",
-          "percentile": 4
-        },
-        {
-          "name": "2026-08-29",
-          "value": "Norfolk Tides",
-          "percentile": 4
-        },
-        {
-          "name": "August",
-          "value": "",
-          "percentile": 16
-        },
-        {
-          "name": "August",
-          "value": "",
-          "percentile": 81
-        },
-        {
-          "name": "2026-09-01",
-          "value": "Durham Bulls",
-          "percentile": 4
-        },
-        {
-          "name": "2026-09-02",
-          "value": "Durham Bulls",
-          "percentile": 6
-        },
-        {
-          "name": "2026-09-03",
-          "value": "Durham Bulls",
-          "percentile": 5
-        },
-        {
-          "name": "2026-09-04",
-          "value": "Durham Bulls",
-          "percentile": 5
-        },
-        {
-          "name": "2026-09-05",
-          "value": "Durham Bulls",
-          "percentile": 4
-        },
-        {
-          "name": "2026-09-07",
-          "value": "Nashville Sounds",
-          "percentile": 3
-        },
-        {
-          "name": "2026-09-09",
-          "value": "Nashville Sounds",
-          "percentile": 5
-        },
-        {
-          "name": "2026-09-11",
-          "value": "Nashville Sounds",
-          "percentile": 4
-        },
-        {
-          "name": "2026-09-12",
-          "value": "Nashville Sounds",
-          "percentile": 4
-        },
-        {
-          "name": "2026-09-13",
-          "value": "Nashville Sounds",
-          "percentile": 4
-        },
-        {
-          "name": "2026-09-15",
-          "value": "Durham Bulls",
-          "percentile": 3
-        },
-        {
-          "name": "2026-09-16",
-          "value": "Durham Bulls",
-          "percentile": 4
-        },
-        {
-          "name": "2026-09-17",
-          "value": "Durham Bulls",
-          "percentile": 4
-        },
-        {
-          "name": "2026-09-18",
-          "value": "Durham Bulls",
-          "percentile": 4
-        },
-        {
-          "name": "September",
-          "value": "",
-          "percentile": 59
         }
       ]
     },
-    "650490": {
-      "name": "Yandy Díaz",
-      "position": "DH",
+    "810938": {
+      "name": "Ben Williamson",
+      "position": "2B",
       "type": "hitting",
       "metrics": [
         {
-          "name": "13",
-          "value": "",
-          "percentile": 91
-        },
-        {
           "name": "Batting Run Value",
-          "value": "Baserunning Run Value",
-          "percentile": 24
+          "value": "-10",
+          "percentile": 1
+        }
+      ]
+    },
+    "663765": {
+      "name": "Jake Woodford",
+      "position": "P",
+      "type": "pitching",
+      "metrics": [
+        {
+          "name": "Usage vs. LHH",
+          "value": "Pitch Run Value",
+          "percentile": 0
         }
       ]
     }
